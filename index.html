@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>✦ Faísca — o jogo que devolve a paquera ao mundo real</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+  :root{ --volt:#D9FF4B; --ink:#131410; --spark:#FF4A1F; --paper:#FBFBF4; --rosa:#FF5CA8; --teal:#1BA39C; }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Space Grotesk',sans-serif;color:var(--ink);background:var(--ink)}
+  .slide{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:64px 24px;position:relative;overflow:hidden}
+  .wrap{max-width:480px;margin:0 auto;width:100%;position:relative;z-index:2}
+  h1,h2{font-family:'Anton',sans-serif;text-transform:uppercase;line-height:.95;letter-spacing:.5px}
+  .eyebrow{font-weight:700;text-transform:uppercase;letter-spacing:3px;font-size:11px;margin-bottom:14px;opacity:.85}
+  p{font-size:16px;line-height:1.55}
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}.d4{transition-delay:.48s}
+  .tape{position:absolute;left:-10%;width:120%;padding:7px 0;font-weight:700;font-size:11px;letter-spacing:3px;text-transform:uppercase;white-space:nowrap;overflow:hidden;z-index:1}
+  .tape span{display:inline-block;animation:mq 22s linear infinite}
+  @keyframes mq{to{transform:translateX(-50%)}}
+  @keyframes pulse{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.3) rotate(15deg)}}
+  .spark{display:inline-block;animation:pulse 1.6s ease-in-out infinite}
+  .card{background:var(--paper);border:3px solid var(--ink);border-radius:16px;box-shadow:6px 6px 0 var(--ink);padding:18px}
+  .num{font-family:'Anton',sans-serif;font-size:50px;line-height:1}
+  .pill{display:inline-block;border:2.5px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:1px}
+  .cta{display:block;text-align:center;font-family:'Anton',sans-serif;font-size:20px;letter-spacing:1.5px;text-transform:uppercase;background:var(--ink);color:var(--volt);border:3px solid var(--ink);border-radius:16px;box-shadow:6px 6px 0 var(--spark);padding:16px;text-decoration:none;margin-top:22px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- 1 · MANIFESTO -->
+<section class="slide" style="background:var(--volt)">
+  <div class="tape" style="top:0;background:var(--ink);color:var(--volt);transform:rotate(-2deg)"><span>✦ faísca ✦ o jogo pós-treino ✦ faísca ✦ o jogo pós-treino ✦ faísca ✦ o jogo pós-treino ✦ faísca ✦ o jogo pós-treino ✦ </span></div>
+  <div class="wrap">
+    <p class="eyebrow reveal">apresentação comercial</p>
+    <h1 class="reveal d1" style="font-size:clamp(54px,15vw,80px)">O jogo que devolve a paquera<br><span style="color:var(--spark)">ao mundo real. <span class="spark">✦</span></span></h1>
+    <p class="reveal d2" style="margin-top:20px;max-width:340px"><strong>Faísca</strong> é a forma 100% privada de dizer "gostei de você" para alguém que está a dez passos — no treino, no café, na festa matinal. Sem app, sem exposição, sem fora na frente de todo mundo.</p>
+    <p class="reveal d3" style="margin-top:24px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:2px;opacity:.7">deslize para conhecer ↓</p>
+  </div>
+  <div class="tape" style="bottom:0;background:var(--spark);color:var(--paper);transform:rotate(1.5deg)"><span>marque em segredo · revele em dupla · ninguém se queima ✦ marque em segredo · revele em dupla · ninguém se queima ✦ </span></div>
+</section>
+
+<!-- 2 · POR QUE NASCEMOS -->
+<section class="slide" style="background:var(--ink);color:var(--paper)">
+  <div class="wrap">
+    <p class="eyebrow reveal" style="color:var(--volt)">por que a faísca nasceu</p>
+    <h2 class="reveal d1" style="font-size:clamp(38px,11vw,56px);color:var(--volt)">Uma geração trocou a balada pelo treino — e perdeu o roteiro da paquera.</h2>
+    <p class="reveal d2" style="margin-top:20px;opacity:.92">Durante décadas, o álcool e a noite fizeram o trabalho de aproximar as pessoas. Essa era acabou: a nova geração acorda às 6h, corre em crew, dança em coffee party ao meio-dia e dorme cedo. O encontro mudou de lugar e de horário — <strong>mas ninguém criou o novo jeito de demonstrar interesse.</strong></p>
+    <p class="reveal d3" style="margin-top:16px;font-weight:700;color:var(--rosa)">A Faísca nasceu para preencher exatamente esse vazio: a ponte entre "te notei" e "vamos tomar um café" — sem que ninguém precise se expor para atravessá-la.</p>
+  </div>
+</section>
+
+<!-- 3 · O MUNDO MUDOU (DADOS) -->
+<section class="slide" style="background:var(--paper)">
+  <div class="wrap">
+    <p class="eyebrow reveal" style="color:var(--spark)">o mundo mudou — e os números provam</p>
+    <h2 class="reveal d1" style="font-size:clamp(36px,10vw,48px)">A vida social migrou para a manhã</h2>
+    <div style="display:flex;flex-direction:column;gap:13px;margin-top:22px">
+      <div class="card reveal d1"><span class="num" style="color:var(--spark)">+85%</span><p style="font-size:14px">de crescimento das corridas oficiais no Brasil em um ano (2.827 → 5.241 provas), com ~15 milhões de corredores ativos e a Gen Z crescendo +2.300% nos 5k/10k.</p></div>
+      <div class="card reveal d2"><span class="num" style="color:var(--teal)">53%</span><p style="font-size:14px">dos brasileiros que bebem reduziram o consumo de álcool no último ano (Datafolha) — e as coffee parties, festas matinais sem álcool, já chegaram ao Brasil com marcas como Mizuno e Bauducco promovendo edições com DJ e pós-corrida.</p></div>
+      <div class="card reveal d3"><span class="num" style="color:var(--rosa)">72%</span><p style="font-size:14px">da Gen Z entra em run clubs especificamente para conhecer pessoas; os clubes no Strava cresceram 3,5x em um ano e 1 em cada 5 usuários já saiu num encontro com alguém do clube.</p></div>
+      <div class="card reveal d4"><span class="num" style="color:var(--ink)">84%</span><p style="font-size:14px">dos usuários do Strava dizem que a razão nº 1 para se exercitar é conexão social. O treino virou o novo bar — corridas com DJ, brunchs e cafés são as novas pistas.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · A FALÊNCIA DO FLERTE VIRTUAL -->
+<section class="slide" style="background:var(--teal);color:var(--paper)">
+  <div class="tape" style="top:0;background:var(--ink);color:var(--rosa);transform:rotate(2deg)"><span>fake · ghosting · conversa que não flui · encontro que não acontece · fake · ghosting · conversa que não flui · </span></div>
+  <div class="wrap">
+    <p class="eyebrow reveal" style="color:var(--volt)">enquanto isso, nos apps…</p>
+    <h2 class="reveal d1" style="font-size:clamp(38px,11vw,54px)">O flerte virtual cansou.</h2>
+    <p class="reveal d2" style="margin-top:18px">Perfis fake, fotos de cinco anos atrás, conversas que morrem antes do primeiro encontro. A geração mais conectada da história está <strong>migrando do app para o Instagram</strong> — e do Instagram para os encontros reais: o treino de sábado, o café, o brunch, a festa que começa às 9h da manhã.</p>
+    <p class="reveal d3" style="margin-top:14px;font-weight:700">O desejo de conhecer gente nunca foi tão grande. O que falta é o instrumento certo no lugar certo: <span style="color:var(--volt)">o mundo real.</span></p>
+  </div>
+</section>
+
+<!-- 5 · POR QUE A GENTE FUNCIONA -->
+<section class="slide" style="background:var(--rosa)">
+  <div class="wrap">
+    <p class="eyebrow reveal" style="color:var(--ink)">o diferencial que faz a adesão acontecer</p>
+    <h2 class="reveal d1" style="font-size:clamp(38px,10vw,50px)">Ninguém quer correr com um cartaz de "estou solteiro".</h2>
+    <div style="display:flex;flex-direction:column;gap:12px;margin-top:22px">
+      <div class="card reveal d1"><p style="font-weight:700">❌ A meia azul</p><p style="font-size:14px;margin-top:4px;line-height:1.5">A trend de correr de meia azul sinalizando "solteiro" teve baixa adesão pelo motivo óbvio: <strong>todo mundo vê a sua intenção.</strong> Exposição mata adesão.</p></div>
+      <div class="card reveal d2"><p style="font-weight:700">❌ O anel verde (Pear Ring)</p><p style="font-size:14px;margin-top:4px;line-height:1.5">Sinal público o tempo todo: homens hesitam (53% temem parecer invasivos) e mulheres relatam se sentir <strong>expostas e abordadas por quem não interessa.</strong></p></div>
+      <div class="card reveal d3"><p style="font-weight:700">❌ Os apps de namoro</p><p style="font-size:14px;margin-top:4px;line-height:1.5">Acertaram na privacidade — é por isso que funcionam — mas vivem <strong>desconectados do mundo real.</strong></p></div>
+      <div class="card reveal d4" style="background:var(--ink);color:var(--paper);border-color:var(--ink);box-shadow:6px 6px 0 var(--spark)">
+        <p style="font-weight:700;color:var(--volt)">✦ A Faísca junta o melhor dos dois mundos</p>
+        <p style="font-size:14px;margin-top:4px;line-height:1.5"><strong style="color:var(--rosa)">A privacidade do app</strong> (interesse 100% secreto até ser mútuo) <strong style="color:var(--rosa)">+ a presença do mundo real</strong> (a pessoa está a dez passos). Ninguém se expõe — e todo mundo quer saber, em segredo, se foi notado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · COMO FUNCIONA -->
+<section class="slide" style="background:var(--volt)">
+  <div class="wrap">
+    <p class="eyebrow reveal">como funciona · sem app, sem download, sem cadastro</p>
+    <h2 class="reveal" style="font-size:clamp(40px,11vw,56px)">Um adesivo.<br>Um link.<br><span style="color:var(--spark)">Zero mico.</span></h2>
+    <div style="display:flex;flex-direction:column;gap:14px;margin-top:24px">
+      <div class="card reveal d1" style="transform:rotate(-1deg)"><span class="pill" style="background:var(--ink);color:var(--volt)">1 · pegue seu número</span><p style="margin-top:10px;font-size:15px">Na chegada do evento, cada um pega um <strong>adesivo numerado</strong> na Estação Faísca, cola na camiseta e faz o check-in no link com o número. Colar o adesivo = entrar no jogo (consentimento físico e visível).</p></div>
+      <div class="card reveal d2" style="transform:rotate(1deg)"><span class="pill" style="background:var(--spark);color:var(--paper);border-color:var(--ink)">2 · marque em segredo</span><p style="margin-top:10px;font-size:15px">Alguém te chamou atenção? Marca o número do peito da pessoa — até 3 — no seu celular. <strong>100% secreto:</strong> nem a gente fofoca.</p></div>
+      <div class="card reveal d3" style="transform:rotate(-1deg)"><span class="pill" style="background:var(--teal);color:var(--paper);border-color:var(--ink)">3 · deu faísca ✦</span><p style="margin-top:10px;font-size:15px">Foi mútuo? Os dois celulares acendem <strong>na hora</strong>, com quebra-gelo pronto e o @ pra chamar — ali, com todo mundo ainda junto. Não foi? <strong>Ninguém nunca fica sabendo.</strong></p></div>
+    </div>
+    <a class="cta reveal d4" href="demo.html">▶ testar a faísca agora (demo 90s)</a>
+  </div>
+</section>
+
+<!-- 7 · PARA QUEM É -->
+<section class="slide" style="background:var(--paper)">
+  <div class="wrap">
+    <p class="eyebrow reveal" style="color:var(--spark)">para quem é</p>
+    <h2 class="reveal d1" style="font-size:clamp(38px,10vw,50px)">Onde tem gente junta e sóbria, tem jogo.</h2>
+    <div class="grid2" style="margin-top:22px">
+      <div class="card reveal d1"><p style="font-weight:700;font-size:15px">🏃 Run clubs & crews</p><p style="font-size:13px;margin-top:4px">O motivo nº 1 de voltar no próximo treino.</p></div>
+      <div class="card reveal d2"><p style="font-weight:700;font-size:15px">📋 Assessorias</p><p style="font-size:13px;margin-top:4px">Aluno com vínculo no grupo não cancela a mensalidade.</p></div>
+      <div class="card reveal d3"><p style="font-weight:700;font-size:15px">☕ Cafés, brunchs & coffee parties</p><p style="font-size:13px;margin-top:4px">A festa matinal ganha sua mecânica de conexão.</p></div>
+      <div class="card reveal d4"><p style="font-weight:700;font-size:15px">🎧 Corridas com DJ & festivais</p><p style="font-size:13px;margin-top:4px">Engajamento mensurável para o organizador da prova.</p></div>
+    </div>
+    <div class="card reveal d4" style="margin-top:14px;background:var(--ink);color:var(--paper)">
+      <p style="font-weight:700;color:var(--volt)">🏷 Marcas</p>
+      <p style="font-size:14px;margin-top:4px;line-height:1.5">Bebidas, sportswear, beleza, bancos: presença física no minuto mais emocionante da semana do público 20-35, com exclusividade de categoria e UGC orgânico todo fim de semana.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · O QUE A FAÍSCA AGREGA -->
+<section class="slide" style="background:var(--ink);color:var(--paper)">
+  <div class="wrap">
+    <p class="eyebrow reveal" style="color:var(--volt)">o que a faísca agrega — em três moedas</p>
+    <h2 class="reveal d1" style="font-size:clamp(36px,10vw,46px);color:var(--volt)">Números, visibilidade e experiência</h2>
+    <div style="display:flex;flex-direction:column;gap:13px;margin-top:22px">
+      <div class="card reveal d1" style="color:var(--ink)"><p style="font-weight:700;color:var(--spark)">📊 Números</p><p style="font-size:14px;margin-top:4px;line-height:1.5">Cada rodada gera dados que esse mercado não tem: presença, recorrência, % de adesão ao jogo, faíscas e mútuas — em relatório automático por evento, cidade e marca.</p></div>
+      <div class="card reveal d2" style="color:var(--ink)"><p style="font-weight:700;color:var(--spark)">📣 Visibilidade</p><p style="font-size:14px;margin-top:4px;line-height:1.5">Adesivos no peito de todos os participantes + cards de story que as pessoas postam porque querem ("deu faísca no treino 👀") = mídia orgânica dentro da história, não em cima dela.</p></div>
+      <div class="card reveal d3" style="color:var(--ink)"><p style="font-weight:700;color:var(--spark)">🤍 Experiência</p><p style="font-size:14px;margin-top:4px;line-height:1.5">Check-in de 20 segundos, sem download, sem cadastro, sem foto obrigatória. Privacidade por desenho (LGPD): dados mínimos, marcações criptografadas e confidenciais — nem organizador, nem marca, nem nós vemos quem marcou quem.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · CATÁLOGO DE ATIVAÇÕES -->
+<section class="slide" style="background:var(--volt)">
+  <div class="wrap">
+    <p class="eyebrow reveal" style="color:var(--spark)">catálogo de ativações</p>
+    <h2 class="reveal d1" style="font-size:clamp(38px,10vw,50px)">Um jogo, muitos palcos.</h2>
+    <div style="display:flex;flex-direction:column;gap:12px;margin-top:22px">
+      <div class="card reveal d1"><p style="font-weight:700">✦ Estação Faísca</p><p style="font-size:14px;margin-top:3px">O formato-base: cartela de adesivos + QR no ponto de chegada do treino. Match na hora, café a dez passos.</p></div>
+      <div class="card reveal d2"><p style="font-weight:700">☕ Faísca Coffee Party</p><p style="font-size:14px;margin-top:3px">A festa matinal com a mecânica embutida: o adesivo entra na pulseira do evento, o jogo abre quando o DJ começa.</p></div>
+      <div class="card reveal d2"><p style="font-weight:700">🎧 Faísca DJ Run</p><p style="font-size:14px;margin-top:3px">Corrida com DJ + jogo na dispersão: o pico de endorfina encontrando o pico de coragem.</p></div>
+      <div class="card reveal d3"><p style="font-weight:700">🏁 Faísca na Prova</p><p style="font-size:14px;margin-top:3px">Edição para corridas oficiais e expos: o número de peito da prova já é o número do jogo.</p></div>
+      <div class="card reveal d3"><p style="font-weight:700">🥤 Produto que dá match</p><p style="font-size:14px;margin-top:3px">QR do jogo impresso em lata, copo ou pulseira da marca: o produto vira o convite, em qualquer lugar do país.</p></div>
+      <div class="card reveal d4" style="background:var(--ink);color:var(--paper)"><p style="font-weight:700;color:var(--volt)">🏷 Club proprietário (white-label)</p><p style="font-size:14px;margin-top:3px">O run club oficial da marca com a Faísca como mecânica exclusiva — a marca deixa de patrocinar comunidade e passa a ser dona de uma.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · COMO ADERIR -->
+<section class="slide" style="background:var(--paper)">
+  <div class="wrap">
+    <p class="eyebrow reveal" style="color:var(--teal)">como entrar no jogo</p>
+    <h2 class="reveal d1" style="font-size:clamp(38px,10vw,50px)">Aderir é mais fácil que correr 5k.</h2>
+    <div style="display:flex;flex-direction:column;gap:13px;margin-top:22px">
+      <div class="card reveal d1"><span class="pill" style="background:var(--volt)">organizadores & crews</span><p style="font-size:14px;margin-top:8px;line-height:1.5">Link do seu evento criado em minutos, <strong>grátis</strong> — com kit pronto: cartela de adesivos para imprimir, roteiro da ativação e relatório automático da rodada. Seu treino vira o programa social da semana.</p></div>
+      <div class="card reveal d2"><span class="pill" style="background:var(--rosa);border-color:var(--ink)">marcas & eventos</span><p style="font-size:14px;margin-top:8px;line-height:1.5">Começa com um <strong>piloto de 4 rodadas</strong>: link exclusivo com sua identidade, exclusividade de categoria, relatório por rodada — e o investimento do piloto é abatível do formato escolhido depois. Proposta sob medida por ativação.</p></div>
+      <div class="card reveal d3"><span class="pill" style="background:var(--teal);color:var(--paper);border-color:var(--ink)">pessoas</span><p style="font-size:14px;margin-top:8px;line-height:1.5">Zero esforço: o link chega pelo grupo do crew ou pelo QR do evento. Sem baixar nada, sem cadastro, sem pagar nada — <strong>jogador nunca paga.</strong></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 · QUEM SOMOS + CONTATO -->
+<section class="slide" style="background:var(--ink);color:var(--paper)">
+  <div class="wrap">
+    <p class="eyebrow reveal" style="color:var(--volt)">quem está por trás</p>
+    <h2 class="reveal d1" style="font-size:clamp(38px,10vw,50px);color:var(--volt)">Tecnologia própria, alma brasileira.</h2>
+    <p class="reveal d2" style="margin-top:18px;opacity:.92">A Faísca é criada e operada pelo <strong>Studio Marin</strong>, estúdio brasileiro de produtos digitais, com plataforma proprietária: identidade por evento, dados em tempo real, relatórios automáticos e privacidade por desenho (LGPD) em cada linha de código. Nascemos no encontro de três mundos que o Brasil domina: corrida, café e paquera.</p>
+    <p class="reveal d3" style="margin-top:22px;text-align:center;font-size:15px"><strong>Andres — Faísca · Studio Marin</strong><br>Instagram: <strong>@ndrs_fma</strong></p>
+    <a class="cta reveal d3" href="demo.html" style="box-shadow:6px 6px 0 var(--rosa)">▶ sentir o jogo na pele (demo)</a>
+    <p class="reveal d4" style="margin-top:22px;text-align:center;font-size:10px;line-height:1.6;opacity:.6;text-transform:uppercase;letter-spacing:1px">Faísca™ — conceito, mecânica e identidade de propriedade de Andres (Studio Marin).<br>Material confidencial · Proibida a reprodução, divulgação ou uso sem autorização expressa.</p>
+  </div>
+  <div class="tape" style="bottom:0;background:var(--volt);color:var(--ink);transform:rotate(-1.5deg)"><span>✦ a faísca sabe — e não conta ✦ a faísca sabe — e não conta ✦ a faísca sabe — e não conta ✦ a faísca sabe — e não conta ✦ </span></div>
+</section>
+
+<script>
+  const io = new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')})},{threshold:0.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
